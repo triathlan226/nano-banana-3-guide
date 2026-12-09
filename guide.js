@@ -180,36 +180,50 @@ const pages = [
   "media": [
    {
     "label": "鉛筆折射",
-    "url": "https://lh3.googleusercontent.com/VtBn_ZJCFKUooDL_eiz4smh6A0Xi704_P-QV-jszSSeWzEV83xWLOwLvObG4IhYjoin89b8aBlBKAYLQ-sZDiTcj081VYklzwF1uKTJL68e8SfD0wQ=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/VtBn_ZJCFKUooDL_eiz4smh6A0Xi704_P-QV-jszSSeWzEV83xWLOwLvObG4IhYjoin89b8aBlBKAYLQ-sZDiTcj081VYklzwF1uKTJL68e8SfD0wQ=w1440-rw-lo",
+    "note": "看水面交界處：同一支直鉛筆，露出水面與浸在水裡的兩段看起來錯開了。撰寫提示詞時，把水位、鉛筆角度與光線方向交代清楚。"
    },
    {
     "label": "磁力線與鐵屑",
-    "url": "https://lh3.googleusercontent.com/BX5IaWT4S2wUsWVniowzQI68NhnwwOrmO1MAi09RKkYQmDr2qYVyfF_wVli87y_UqP9jwl3Gp8IilY2AdmCk__EAiSqYjysdIOIgTWl5eAxVNJdH5D4=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/BX5IaWT4S2wUsWVniowzQI68NhnwwOrmO1MAi09RKkYQmDr2qYVyfF_wVli87y_UqP9jwl3Gp8IilY2AdmCk__EAiSqYjysdIOIgTWl5eAxVNJdH5D4=w1440-rw-lo",
+    "note": "先找磁鐵的兩極，再沿著鐵屑形成的弧線移動視線，觀察哪些地方排列最密。"
    },
    {
     "label": "水面上的胡椒",
-    "url": "https://lh3.googleusercontent.com/slzIs8MYMyfvhZRCA1_Z8hOSnzGzrelj-eDtN0z1QUwdSQ6AN80O5t9j7kqYo4l_uNQJonepcoTFxVaYwf08ulJovNrQydc9aqjM07XV81dX28nEog=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/slzIs8MYMyfvhZRCA1_Z8hOSnzGzrelj-eDtN0z1QUwdSQ6AN80O5t9j7kqYo4l_uNQJonepcoTFxVaYwf08ulJovNrQydc9aqjM07XV81dX28nEog=w1440-rw-lo",
+    "note": "注意液滴落下的位置和胡椒退開的方向。要呈現表面張力差，可以在提示詞裡指定俯視鏡位與接觸的瞬間。"
    },
    {
     "label": "植物氣孔",
-    "url": "https://lh3.googleusercontent.com/7Ze3KegG2k-pTxXQopuQesFrsoF41Hkz2G5ngUeKUYfL176lQ4tBFWYHAKAj4MMnKKmc5LPx4AcrvaRZppkeLsZMcPnON-mm_lcUOSzfgG3Mg_DG=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/7Ze3KegG2k-pTxXQopuQesFrsoF41Hkz2G5ngUeKUYfL176lQ4tBFWYHAKAj4MMnKKmc5LPx4AcrvaRZppkeLsZMcPnON-mm_lcUOSzfgG3Mg_DG=w1440-rw-lo",
+    "note": "找到成對的保衛細胞，再看中間的小孔。顯微影像的說服力來自結構關係，鮮明的配色只是輔助。"
    },
    {
     "label": "洋蔥細胞質壁分離",
-    "url": "https://lh3.googleusercontent.com/HkOC0fyNOlfOEwirrEJS_WQCLyIj4Yvj1X_fkZ8tvGbxXUx8gtWlicZ6Gh1WGMgzJKGnqeAKQlSv9K8iR4LAercTyGZQFAjCkcCEMb_J3OqyaLasVQ=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/HkOC0fyNOlfOEwirrEJS_WQCLyIj4Yvj1X_fkZ8tvGbxXUx8gtWlicZ6Gh1WGMgzJKGnqeAKQlSv9K8iR4LAercTyGZQFAjCkcCEMb_J3OqyaLasVQ=w1440-rw-lo",
+    "note": "看紫色細胞內容物和外側細胞壁之間的空隙。這個例子用顯微鏡視角呈現質壁分離。"
    },
    {
     "label": "階梯狀石灰華池",
-    "url": "https://lh3.googleusercontent.com/NhYPjA5oiVunOxz39qk97xyrG_99HkdzCL_g6LcVMKWncjfW4mVIzFwBvwd34QEkYcBkCZGSJDWNv4NxA_C0Dk7t-jfq9GJyhWLfwWSEnySVRenn=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/NhYPjA5oiVunOxz39qk97xyrG_99HkdzCL_g6LcVMKWncjfW4mVIzFwBvwd34QEkYcBkCZGSJDWNv4NxA_C0Dk7t-jfq9GJyhWLfwWSEnySVRenn=w1440-rw-lo",
+    "note": "沿著土耳其藍的池緣逐層往下看。提示詞能同時指定自然地貌和紙雕模型的表現手法。"
    },
    {
     "label": "巨石間的石屋",
-    "url": "https://lh3.googleusercontent.com/1ilUYTme1QuQi9tCQZA6Ik1vSa-YRXLlVrYw80Vr7EUEmXy-UajJl56CB7PJr-xraOdw_GP5OsBmlgvLEahJfmxjLNwZBBYZrWqceqBOFODFGhdTqA=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/1ilUYTme1QuQi9tCQZA6Ik1vSa-YRXLlVrYw80Vr7EUEmXy-UajJl56CB7PJr-xraOdw_GP5OsBmlgvLEahJfmxjLNwZBBYZrWqceqBOFODFGhdTqA=w1440-rw-lo",
+    "note": "這張水彩畫描繪葡萄牙的巨石屋 Casa do Penedo。認地點時，可以先看巨石與屋身的位置關係。"
    },
    {
     "label": "龍血樹",
-    "url": "https://lh3.googleusercontent.com/Mpg_NQWtHyhzr9hNorsn08fXIDvMYK_m6sq0GDtpVrnXNGz1TMANa7PnNOSjP-7KaJ0Dn3z1xsQW_7JtjBFQT6EaqxHLdFU3iK8HA8Th5VVRu6bS=w1440-rw-lo"
+    "url": "https://lh3.googleusercontent.com/Mpg_NQWtHyhzr9hNorsn08fXIDvMYK_m6sq0GDtpVrnXNGz1TMANa7PnNOSjP-7KaJ0Dn3z1xsQW_7JtjBFQT6EaqxHLdFU3iK8HA8Th5VVRu6bS=w1440-rw-lo",
+    "note": "留意樹枝在哪裡分叉，又如何撐起傘狀樹冠。介紹植物時，外形特徵比背景顏色更值得核對。"
    }
+  ],
+  "links": [
+   [
+    "對照官網提示詞",
+    "https://deepmind.google/models/nano-banana/nano-banana-3/#capabilities"
+   ]
   ]
  },
  {
@@ -265,23 +279,23 @@ const pages = [
   "anchor": "capabilities",
   "media": [
    {
-    "label": "在地化示範 1",
+    "label": "樓梯間的展館指標",
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/Rus7UhLT--4d9rox/rt-wm__nano-banana__localization__01__261207.webm"
    },
    {
-    "label": "在地化示範 2",
+    "label": "場館導視系統",
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/YeU36dm4y4CVaMtm/rt-wm__nano-banana__localization__02__261207.webm"
    },
    {
-    "label": "在地化示範 3",
+    "label": "幾何圖案書刊",
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/1CYRRUaOofjtbLjm/rt-wm__nano-banana__localization__03__261207.webm"
    },
    {
-    "label": "在地化示範 4",
+    "label": "彩色票券",
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/buBcrvZvdxLPLa6Y/rt-wm__nano-banana__localization__04__261207.webm"
    },
    {
-    "label": "在地化示範 5",
+    "label": "咖啡包裝系列",
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/GyFicxO1PmADfT1a/rt-wm__nano-banana__localization__05__261207.webm"
    }
   ]
@@ -350,7 +364,7 @@ const pages = [
     "url": "https://lh3.googleusercontent.com/nLZR8yRhTIojIPrblqPF_6k4iZ_YNjH7WgNs07a4-3bHD_LOz6is3_6_CMoTdBSi4fYgDY1JqAwPkoStgW7rKeoqbY0czEHiQX7lZ0dGzAD1b78rLQ=w1440-rw-lo"
    },
    {
-    "label": "光影習作",
+    "label": "騰空的滑雪板手",
     "url": "https://lh3.googleusercontent.com/oarEaQ261Jy1RBf9ku3KuI55Cs8NOmV04ld1EfabmrI_NPh2Qv4Dz8hIMvcQC7OMNqn6IRdRFvFqwI7h6EBcAcYxy7lN1fbCGLHaeLFN-PBJ2BrQ=w1440-rw-lo"
    },
    {
@@ -370,7 +384,7 @@ const pages = [
     "url": "https://lh3.googleusercontent.com/9JrNnPbXry5U72nhEcHMnFp4MLOaH7N1M-CSpsfnpSwnsApSJjQ15eYa8dXWtGOLsgOWky9ti1XQESo7o8pg908TJmuUAQvXT8sbvdNVH5HKK5Xt=w1440-rw-lo"
    },
    {
-    "label": "材質習作",
+    "label": "紅色背景前的雙鳥",
     "url": "https://lh3.googleusercontent.com/5dc7PDi1wdhvezNYqv-sTX1rbpmr0bRB3OlJmp-RD10y6hJ2WGujXLDTA9ySTFPVFb4-KrCdDCLMPPbR0yKsYGq9Edj1Cd_VjXZqK3ie3FNG17rN6Q=w1440-rw-lo"
    }
   ]
@@ -630,7 +644,7 @@ const pages = [
  {
   "group": "評測與使用",
   "title": "辨識 AI 影像",
-  "note": "Google 表示，模型訓練與評測涵蓋資料過濾、標註、紅隊測試、兒少安全與再現性議題。生成的圖像帶有肉眼不可見的 SynthID 浮水印，可用來辨識 AI 生成或編輯的影像。",
+  "note": "Google 表示，模型訓練與評測涵蓋資料過濾、標註、紅隊測試、兒少安全與不同群體在生成內容中的呈現。生成的圖像帶有肉眼不可見的 SynthID 浮水印，可用來辨識 AI 生成或編輯的影像。",
   "anchor": "safety",
   "media": []
  },

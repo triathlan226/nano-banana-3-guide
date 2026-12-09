@@ -38,7 +38,7 @@ function render(){
   else{
     if(p.media.length>1){const sel=element('select',null,'picker');sel.setAttribute('aria-label','選擇本節範例');p.media.forEach((m,i)=>sel.add(new Option((i+1)+' / '+p.media.length+'　'+m.label,i)));sel.value=slide;sel.onchange=()=>go(page,Number(sel.value));body.append(sel)}
     if(p.media.length)body.append(mediaBox(p.media[slide],p));
-    body.append(element('p',p.note));
+    body.append(element('p',p.media[slide]?.note || p.note));
     if(p.links){const row=element('div',null,'links');p.links.forEach(([t,u])=>row.append(link(t+' ↗',u)));body.append(row)}
     body.append(link('來源　Google DeepMind ↗',official+'#'+p.anchor,'source'))
   }
